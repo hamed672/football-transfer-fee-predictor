@@ -1,0 +1,15 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Données et bases lourdes (ex: data/*.parquet, *.duckdb)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Logs de sortie temporaires et IDE
+*_output.txt
+.vscode/
+.DS_Store
