@@ -140,9 +140,9 @@ if submitted:
         st.warning("Minutes en Top 5 supérieures aux minutes totales : valeur ramenée au total.")
     if mv >= 80:
         st.warning("Valeur marchande ≥ 80 M€ : seulement 22 transferts de ce niveau dans la base. "
-                   "Sur 14 cas testés hors échantillon, le modèle a sous-estimé d'environ 25 % en "
-                   "moyenne : l'estimation centrale est probablement basse, à lire avec la borne "
-                   "haute de l'intervalle.")
+                   "Sur 14 cas testés hors échantillon, le modèle a eu tendance à sous-estimer "
+                   "(environ 25 % en moyenne, résultat fragile) : l'estimation centrale est "
+                   "peut-être basse, à lire avec la borne haute de l'intervalle.")
     if buyer_val > 1285:
         st.warning("Valeur de l'effectif acheteur supérieure au maximum de la base "
                    "d'entraînement (≈ 1 285 M€) : le modèle la traite comme ce maximum.")

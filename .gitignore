@@ -13,3 +13,7 @@ data/
 *_output.txt
 .vscode/
 .DS_Store
+# Exports et fichiers générés
+*_export.csv
+*.parquet
+.ipynb_checkpoints/
