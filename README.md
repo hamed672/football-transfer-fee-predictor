@@ -65,6 +65,8 @@ championnat dans les 200 jours suivant le transfert.
 - Les variables doivent être saisies **à la date du transfert** (valeur marchande d'avant le
   transfert, pas la valeur actuelle, souvent révisée ensuite).
 - Ne mesure ni l'image de marque, ni la négociation, ni le contexte financier des clubs.
+- L'ancienneté chez le club vendeur doit toujours être renseignée dans l'application ; le
+  modèle gère le cas « inconnue », mais le formulaire ne le propose plus.
 
 ## Cas d'étude : Ayyoub Bouaddi (Lille vers Manchester City, août 2026)
 
