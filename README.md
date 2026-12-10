@@ -1,5 +1,5 @@
 # Estimation du montant de transfert (Top 5 européen, 2017-2026)
-
+![Application](docs/capture.png)
 Modèle de machine learning qui estime le montant d'un transfert payant vers un club de
 Premier League, Liga, Serie A, Bundesliga ou Ligue 1, avec un intervalle d'incertitude et
 une explication des facteurs. Application web Streamlit incluse. Projet personnel, non
